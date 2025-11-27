@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+}
+
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #00747b;
+  color: white;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.sidebar a {
+  background: #00747b;
+  color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  border-left: 4px solid #007bff;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background-color: #007bff;
+}
+
+.logout {
+  margin-top: auto;
+}
+
+.logout button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+
+
+.nav-links a:hover {
+  background-color: #f0f0f0;
+}
+
+
+
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f9fff9;
+}
+
+.welcome-box {
+  border: 1px solid black;
+  border-radius: 15px;
+  padding: 250px;
+  background-color: #f0fff0;
+  text-align: center;
+}
+
+.welcome-box h2 {
+  font-size: 50px;
+}
+.sidebar h2,
+.sidebar a {
+  color: #ffff;
+
+}
+.sidebar a:hover {
+  color: #ffff;
+}
+.divider {
+width: 80%;
+border: none;
+border-top: 1px solid rgba(255, 255, 255, 0.3); 
+margin: 10px 0;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+}
